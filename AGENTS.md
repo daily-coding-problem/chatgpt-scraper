@@ -1,5 +1,7 @@
 # Agent notes
 
+Commit your changes first: Bellows checks only committed changes, so uncommitted edits are not tested.
+
 Run the local check before opening a pull request:
 
 ```sh

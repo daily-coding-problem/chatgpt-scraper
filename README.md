@@ -231,6 +231,8 @@ poetry run python main.py
 
 There are no unit tests. The local Bellows check installs the project and runs `main.py --help`. It does not run the scraper, which needs a ChatGPT account, so it proves only that the project installs and starts.
 
+Commit your changes first: Bellows checks only committed changes, so uncommitted edits are not tested.
+
 Run it from the repository root with [Bellows](https://github.com/cinderwood-labs/bellows) and Flox installed:
 
 ```sh

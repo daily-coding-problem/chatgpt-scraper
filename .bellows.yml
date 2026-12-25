@@ -9,7 +9,7 @@ profiles:
     executor: flox
     checks:
       install:
-        argv: [env, POETRY_VIRTUALENVS_CREATE=true, POETRY_VIRTUALENVS_IN_PROJECT=true, uvx, --managed-python, --python, "3.9", poetry@1.8.5, install, --no-root]
+        argv: [env, POETRY_VIRTUALENVS_CREATE=true, POETRY_VIRTUALENVS_IN_PROJECT=true, UV_PYTHON_INSTALL_DIR=.uv-python, uvx, --managed-python, --python, "3.9", poetry@1.8.5, install, --no-root]
       options:
-        argv: [env, POETRY_VIRTUALENVS_CREATE=true, POETRY_VIRTUALENVS_IN_PROJECT=true, sh, -c, "uvx --managed-python --python 3.9 poetry@1.8.5 install --no-root && uvx --managed-python --python 3.9 poetry@1.8.5 run python main.py --help"]
+        argv: [.venv/bin/python, main.py, --help]
         needs: [install]
