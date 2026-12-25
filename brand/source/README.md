@@ -1,8 +1,9 @@
 # Banner source
 
 `brand/banner.png` and `brand/banner.gif` are drawn from a fresh run of `main.py --help`: the build installs the
-project, runs the command and shows the options it prints. Nothing opens a browser or signs in to ChatGPT, and the
-command runs without your environment variables. The build stops if an option the banner names is gone.
+project, runs the command and shows the options it prints. Nothing opens a browser or signs in to ChatGPT. The command
+gets only `PATH`, `HOME` and `COLUMNS` from your shell, but `main.py` still loads your `.env` file; the help prints no
+values from it. The build stops if an option the banner names is gone.
 
 It needs Node 22.12 or later, `uv`, `ffmpeg`, a Chrome or `chrome-headless-shell` executable, the
 `lib/chatgpt-scraper-lib` submodule and network access.

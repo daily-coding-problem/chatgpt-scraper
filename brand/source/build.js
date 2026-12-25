@@ -26,7 +26,8 @@ function help() {
   const env = { ...process.env, POETRY_VIRTUALENVS_CREATE: 'true', POETRY_VIRTUALENVS_IN_PROJECT: 'true' };
   execFileSync('uvx', ['--managed-python', '--python', '3.9', 'poetry@1.8.5', 'install', '--no-root'],
     { cwd: ROOT, env, stdio: 'inherit' });
-  // Only PATH and HOME, so no account or prompt in the builder's environment can reach the run. COLUMNS fits the window.
+  // Only PATH and HOME from the shell. main.py still loads a .env file, so accounts and prompts set there do reach the
+  // run; the help prints none of their values. COLUMNS fits the window.
   const out = execFileSync(path.join(ROOT, '.venv/bin/python'), ['-B', 'main.py', '--help'],
     { cwd: ROOT, env: { PATH: process.env.PATH, HOME: process.env.HOME, COLUMNS: '78' }, encoding: 'utf8' });
   // What the command prints before the usage line names its author and email address.
