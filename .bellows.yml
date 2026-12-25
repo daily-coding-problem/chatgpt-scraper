@@ -1,0 +1,15 @@
+# Local checks run by Bellows (https://github.com/cinderwood-labs/bellows). There are no hosted workflows.
+version: 1
+
+secrets:
+  mode: none
+
+profiles:
+  local:
+    executor: flox
+    checks:
+      install:
+        argv: [env, POETRY_VIRTUALENVS_CREATE=true, POETRY_VIRTUALENVS_IN_PROJECT=true, uvx, --managed-python, --python, "3.9", poetry@1.8.5, install, --no-root]
+      options:
+        argv: [env, POETRY_VIRTUALENVS_CREATE=true, POETRY_VIRTUALENVS_IN_PROJECT=true, sh, -c, "uvx --managed-python --python 3.9 poetry@1.8.5 install --no-root && uvx --managed-python --python 3.9 poetry@1.8.5 run python main.py --help"]
+        needs: [install]

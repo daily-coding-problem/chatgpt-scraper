@@ -1,0 +1,337 @@
+{
+  "lockfile-version": 1,
+  "manifest": {
+    "schema-version": "1.12.0",
+    "install": {
+      "git": {
+        "pkg-path": "git"
+      },
+      "postgresql": {
+        "pkg-path": "postgresql_17",
+        "pkg-group": "postgres"
+      },
+      "uv": {
+        "pkg-path": "uv"
+      }
+    },
+    "options": {
+      "systems": [
+        "aarch64-darwin",
+        "aarch64-linux",
+        "x86_64-linux"
+      ]
+    }
+  },
+  "packages": [
+    {
+      "attr_path": "postgresql_17",
+      "broken": false,
+      "derivation": "/nix/store/84z70vc743ig6kzj7cbgwzxai3jh43kj-postgresql-17.12.drv",
+      "description": "Powerful, open source object-relational database system",
+      "install_id": "postgresql",
+      "license": "PostgreSQL",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "name": "postgresql-17.12",
+      "pname": "postgresql_17",
+      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "rev_count": 1143916,
+      "rev_date": "2026-12-16T22:32:21Z",
+      "scrape_date": "2026-12-18T05:53:25.829775Z",
+      "stabilities": [
+        "unstable",
+        "staging"
+      ],
+      "unfree": false,
+      "version": "17.12",
+      "outputs_to_install": [
+        "man",
+        "out"
+      ],
+      "outputs": {
+        "dev": "/nix/store/mkihxpw8vw17v36vlck4pnnifwwzpi5g-postgresql-17.12-dev",
+        "doc": "/nix/store/nfs2s0fycf3ndfsagssrh0akd5ah7ylh-postgresql-17.12-doc",
+        "jit": "/nix/store/4arkpyb44fs8sc5hp9l7xjsxyy0099dd-postgresql-17.12-jit",
+        "lib": "/nix/store/mz64dddvijrwpvhg5vcqj546lq841m46-postgresql-17.12-lib",
+        "man": "/nix/store/7v5kwkh5p31mrlss52csll7qfg1jmkdq-postgresql-17.12-man",
+        "out": "/nix/store/8k937lhhr07pnma6vk6xc8p225m3x6ds-postgresql-17.12",
+        "plperl": "/nix/store/x56j1fpbj44rz476ylayv9q75h71mgdy-postgresql-17.12-plperl",
+        "plpython3": "/nix/store/2lbfm8z4zrc52k5wr1i3bzk6gncffbff-postgresql-17.12-plpython3",
+        "pltcl": "/nix/store/pfc19msw0j0mq9pv7y1hl3zv1sr1g37v-postgresql-17.12-pltcl"
+      },
+      "system": "aarch64-darwin",
+      "group": "postgres",
+      "priority": 5
+    },
+    {
+      "attr_path": "postgresql_17",
+      "broken": false,
+      "derivation": "/nix/store/2b5h5d2hklrps6cqdg8fy2fgrvgdp3qg-postgresql-17.12.drv",
+      "description": "Powerful, open source object-relational database system",
+      "install_id": "postgresql",
+      "license": "PostgreSQL",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "name": "postgresql-17.12",
+      "pname": "postgresql_17",
+      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "rev_count": 1143916,
+      "rev_date": "2026-12-16T22:32:21Z",
+      "scrape_date": "2026-12-18T06:23:53.990229Z",
+      "stabilities": [
+        "unstable",
+        "staging"
+      ],
+      "unfree": false,
+      "version": "17.12",
+      "outputs_to_install": [
+        "man",
+        "out"
+      ],
+      "outputs": {
+        "debug": "/nix/store/6lh8a7g5xrnhd091a0vq6clkcz22qka8-postgresql-17.12-debug",
+        "dev": "/nix/store/j2b6fw7jlav6rhk4f3y5fy4aq82pgg2z-postgresql-17.12-dev",
+        "doc": "/nix/store/1wpd1drpr2z47rpsg67ramrq2hfygrd9-postgresql-17.12-doc",
+        "jit": "/nix/store/z083c0f4sqyqx9mgkwn961icbab0h95k-postgresql-17.12-jit",
+        "lib": "/nix/store/am1f39nhk33j5chh9c26kd8k3hzwajfa-postgresql-17.12-lib",
+        "man": "/nix/store/hpr28agzfwpw7gwskp67jcymp4sy981j-postgresql-17.12-man",
+        "out": "/nix/store/pckh0n603hjwiy96444yxvsclxgi7jgw-postgresql-17.12",
+        "plperl": "/nix/store/24jszddbzqqzn6cv8vxf5h03igzy41g3-postgresql-17.12-plperl",
+        "plpython3": "/nix/store/hkx444046kbix3ii0d8dz6yxxayzvwnk-postgresql-17.12-plpython3",
+        "pltcl": "/nix/store/sq0j306lwbmk9snlwlpwl64nlws7hjl1-postgresql-17.12-pltcl"
+      },
+      "system": "aarch64-linux",
+      "group": "postgres",
+      "priority": 5
+    },
+    {
+      "attr_path": "postgresql_17",
+      "broken": false,
+      "derivation": "/nix/store/dm407v5dl42s78i31dmij5l576v2ivpx-postgresql-17.12.drv",
+      "description": "Powerful, open source object-relational database system",
+      "install_id": "postgresql",
+      "license": "PostgreSQL",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "name": "postgresql-17.12",
+      "pname": "postgresql_17",
+      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "rev_count": 1143916,
+      "rev_date": "2026-12-16T22:32:21Z",
+      "scrape_date": "2026-12-18T06:57:00.757561Z",
+      "stabilities": [
+        "unstable",
+        "staging"
+      ],
+      "unfree": false,
+      "version": "17.12",
+      "outputs_to_install": [
+        "man",
+        "out"
+      ],
+      "outputs": {
+        "debug": "/nix/store/vkivdbgv0iiar41gq0qafwx15w4bs12s-postgresql-17.12-debug",
+        "dev": "/nix/store/5dg2fchdfnww0wxz57ndvgpr7494r3gw-postgresql-17.12-dev",
+        "doc": "/nix/store/a6lhr3p99ncvrjxlkqgfbxbgx1haz9k6-postgresql-17.12-doc",
+        "jit": "/nix/store/5f2igr7fvz37bgr2vgjacbrlhhn7nkaa-postgresql-17.12-jit",
+        "lib": "/nix/store/5fk769zmz60cxfdrz5h4rhrdv97nc57j-postgresql-17.12-lib",
+        "man": "/nix/store/d33kzpb28n7wjzd411924q6fn93p6gpk-postgresql-17.12-man",
+        "out": "/nix/store/zfa3fwa7v21vqrczp7mlyvh0nyc5nm1z-postgresql-17.12",
+        "plperl": "/nix/store/qa43hqc65h87b9y68zlfxbbv5cqgkl95-postgresql-17.12-plperl",
+        "plpython3": "/nix/store/f67a60khmk6hvh3i7an6dxkgqa70lm96-postgresql-17.12-plpython3",
+        "pltcl": "/nix/store/cjl2gzgdz7ncmhrcmq829w736rax3jr4-postgresql-17.12-pltcl"
+      },
+      "system": "x86_64-linux",
+      "group": "postgres",
+      "priority": 5
+    },
+    {
+      "attr_path": "git",
+      "broken": false,
+      "derivation": "/nix/store/5pv23n7mhi0cc5h0wwmmjkk98db61178-git-2.56.1.drv",
+      "description": "Distributed version control system",
+      "install_id": "git",
+      "license": "GPL-2.0-only",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "name": "git-2.56.1",
+      "pname": "git",
+      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "rev_count": 1143916,
+      "rev_date": "2026-12-16T22:32:21Z",
+      "scrape_date": "2026-12-18T05:53:25.647808Z",
+      "stabilities": [
+        "unstable",
+        "staging"
+      ],
+      "unfree": false,
+      "version": "2.56.1",
+      "outputs_to_install": [
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "doc": "/nix/store/l5xdxldsf2rw669b7armf6klfi66gvpw-git-2.56.1-doc",
+        "out": "/nix/store/348mivsp9dx5q2mxc1244ah7gqzd3mkk-git-2.56.1"
+      },
+      "system": "aarch64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "git",
+      "broken": false,
+      "derivation": "/nix/store/n5rf3ihqxhy7by3lfvqk71b2bkb8if16-git-2.56.1.drv",
+      "description": "Distributed version control system",
+      "install_id": "git",
+      "license": "GPL-2.0-only",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "name": "git-2.56.1",
+      "pname": "git",
+      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "rev_count": 1143916,
+      "rev_date": "2026-12-16T22:32:21Z",
+      "scrape_date": "2026-12-18T06:23:53.826693Z",
+      "stabilities": [
+        "unstable",
+        "staging"
+      ],
+      "unfree": false,
+      "version": "2.56.1",
+      "outputs_to_install": [
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "debug": "/nix/store/8l6ax9a786nc3kyvjym0vv6wbpkkr2nq-git-2.56.1-debug",
+        "doc": "/nix/store/wwbx1925f6c5m64s374gms3mj2ivvw52-git-2.56.1-doc",
+        "out": "/nix/store/a19nll1xma72xfjjpnkn6637hykl7w55-git-2.56.1"
+      },
+      "system": "aarch64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "git",
+      "broken": false,
+      "derivation": "/nix/store/2mk8s494rb8sl6nsvc63m35m6qz9ybqz-git-2.56.1.drv",
+      "description": "Distributed version control system",
+      "install_id": "git",
+      "license": "GPL-2.0-only",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "name": "git-2.56.1",
+      "pname": "git",
+      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "rev_count": 1143916,
+      "rev_date": "2026-12-16T22:32:21Z",
+      "scrape_date": "2026-12-18T06:57:00.586454Z",
+      "stabilities": [
+        "unstable",
+        "staging"
+      ],
+      "unfree": false,
+      "version": "2.56.1",
+      "outputs_to_install": [
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "debug": "/nix/store/iwn9hbvhlchfm8v980jsq0jk3rmv62rm-git-2.56.1-debug",
+        "doc": "/nix/store/z86w3jlr0l41gg6ssnpdqaxj8mbxg6ss-git-2.56.1-doc",
+        "out": "/nix/store/b532kbnryf5cnyzrvbwvrzw0qp14vq5y-git-2.56.1"
+      },
+      "system": "x86_64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "uv",
+      "broken": false,
+      "derivation": "/nix/store/84sckb5ffz3aq1anvxhmk3qr28hkagac-uv-0.13.13.drv",
+      "description": "Extremely fast Python package installer and resolver, written in Rust",
+      "install_id": "uv",
+      "license": "[ Apache-2.0, MIT ]",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "name": "uv-0.13.13",
+      "pname": "uv",
+      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "rev_count": 1143916,
+      "rev_date": "2026-12-16T22:32:21Z",
+      "scrape_date": "2026-12-18T05:53:26.034183Z",
+      "stabilities": [
+        "unstable",
+        "staging"
+      ],
+      "unfree": false,
+      "version": "0.13.13",
+      "outputs_to_install": [
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/phsvmmgm5sjv9j59mkjp8i15b479aa5n-uv-0.13.13"
+      },
+      "system": "aarch64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "uv",
+      "broken": false,
+      "derivation": "/nix/store/ng6blqnjzd1xsf8vmxzcsg3dmyzd3345-uv-0.13.13.drv",
+      "description": "Extremely fast Python package installer and resolver, written in Rust",
+      "install_id": "uv",
+      "license": "[ Apache-2.0, MIT ]",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "name": "uv-0.13.13",
+      "pname": "uv",
+      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "rev_count": 1143916,
+      "rev_date": "2026-12-16T22:32:21Z",
+      "scrape_date": "2026-12-18T06:23:54.190585Z",
+      "stabilities": [
+        "unstable",
+        "staging"
+      ],
+      "unfree": false,
+      "version": "0.13.13",
+      "outputs_to_install": [
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/jwlzc7kj20s564kc9pbs5gx2wwypna5l-uv-0.13.13"
+      },
+      "system": "aarch64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "uv",
+      "broken": false,
+      "derivation": "/nix/store/727s78hwpca5wgawzxvmsk7fd5brcgl9-uv-0.13.13.drv",
+      "description": "Extremely fast Python package installer and resolver, written in Rust",
+      "install_id": "uv",
+      "license": "[ Apache-2.0, MIT ]",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "name": "uv-0.13.13",
+      "pname": "uv",
+      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "rev_count": 1143916,
+      "rev_date": "2026-12-16T22:32:21Z",
+      "scrape_date": "2026-12-18T06:57:00.950677Z",
+      "stabilities": [
+        "unstable",
+        "staging"
+      ],
+      "unfree": false,
+      "version": "0.13.13",
+      "outputs_to_install": [
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/4s9j28f3sb3w3bacyjsxj2xrz235vxd8-uv-0.13.13"
+      },
+      "system": "x86_64-linux",
+      "group": "toplevel",
+      "priority": 5
+    }
+  ]
+}
