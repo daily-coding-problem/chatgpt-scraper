@@ -13,9 +13,6 @@ USER root
 # Install necessary dependencies including Chrome
 RUN apt-get update && \
     apt-get install -y \
-        postgresql-client \
-        postgresql-server-dev-all \
-        build-essential \
         curl \
         wget \
         gnupg && \
@@ -29,8 +26,9 @@ RUN apt-get update && \
 # Switch to the non-root user user
 USER user
 
-# Install poetry
-RUN curl -sSL https://install.python-poetry.org | python3 -
+# Install poetry at the version .bellows.yml uses: the newest needs Python 3.10,
+# and Poetry 2 removed the "lock --no-update" option used below
+RUN curl -sSL https://install.python-poetry.org | python3 - --version 1.8.5
 
 # Set up poetry environment variables
 ENV PATH="/home/user/.local/bin:${PATH}"
