@@ -3,8 +3,6 @@ schema-version = "1.12.0"
 [install]
 git.pkg-path = "git"
 uv.pkg-path = "uv"
-postgresql.pkg-path = "postgresql_17"
-postgresql.pkg-group = "postgres"
 
 [options]
 systems = ["aarch64-darwin", "aarch64-linux", "x86_64-linux"]
