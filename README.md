@@ -22,6 +22,7 @@ A Selenium-based ChatGPT interaction automation tool. This script initializes a 
   - [Configure Headless Mode](#configure-headless-mode)
   - [Configure Log Level](#configure-log-level)
 - [Usage](#usage)
+- [Test](#test)
 - [License](#license)
 
 ## Features
@@ -225,6 +226,20 @@ Or without Docker:
 ```sh
 poetry run python main.py
 ```
+
+## Test
+
+There are no unit tests. The local Bellows check installs the project and runs `main.py --help`. It does not run the scraper, which needs a ChatGPT account, so it proves only that the project installs and starts.
+
+Commit your changes first: Bellows checks only committed changes, so uncommitted edits are not tested.
+
+Run it from the repository root with [Bellows](https://github.com/cinderwood-labs/bellows) and Flox installed:
+
+```sh
+bellows verify --repository daily-coding-problem/chatgpt-scraper --base origin/main --profile local --submodules recursive
+```
+
+The profile is defined in [.bellows.yml](.bellows.yml), and its tools come from the Flox environment in [.flox](.flox).
 
 ## License
 
