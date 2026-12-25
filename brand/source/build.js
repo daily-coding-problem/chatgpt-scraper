@@ -95,6 +95,7 @@ async function main() {
   const views = ITEMS.map(item => view(lines, item));
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT);
+  let total = 0;
   const browser = await puppeteer.launch({ executablePath: process.env.CHROME, headless: 'shell', args: ['--hide-scrollbars'] });
   try {
     const page = await browser.newPage();
@@ -119,15 +120,18 @@ async function main() {
         const name = `${String(frame++).padStart(3, '0')}.png`;
         await shot(i, shown, path.join(OUT, name));
         list += `file '${name}'\nduration ${seconds}\n`;
+        total += seconds;
       }
     }
-    // The concat demuxer ignores the last duration unless the last frame is listed again.
+    // The concat demuxer ignores the last duration unless the last frame is listed again, and then applies it twice,
+    // so ffmpeg is cut off at the summed durations.
     list += `file '${String(frame - 1).padStart(3, '0')}.png'\n`;
     fs.writeFileSync(path.join(OUT, 'list.txt'), list);
   } finally {
     await browser.close();
   }
-  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-i', path.join(OUT, 'list.txt'), '-vf',
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-i', path.join(OUT, 'list.txt'),
+    '-t', total.toFixed(2), '-vf',
     'fps=10,split[a][b];[a]palettegen=max_colors=96:stats_mode=diff[p];[b][p]paletteuse=dither=none:diff_mode=rectangle',
     '-loop', '0', path.join(ROOT, 'brand/banner.gif')], { stdio: 'inherit' });
   console.log('Wrote brand/banner.png and brand/banner.gif');
