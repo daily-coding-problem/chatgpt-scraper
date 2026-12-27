@@ -10,12 +10,12 @@
 </p>
 
 <p>
-  <a href="main.py"><img src="https://img.shields.io/badge/Python-code-DDD7F4?style=flat-square&labelColor=211B42&logo=python&logoColor=DDD7F4" alt="Written in Python"></a>
-  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Selenium-browser-DDD7F4?style=flat-square&labelColor=211B42&logo=selenium&logoColor=DDD7F4" alt="Drives the browser with Selenium"></a>
-  <a href="Dockerfile"><img src="https://img.shields.io/badge/Docker-image-DDD7F4?style=flat-square&labelColor=211B42&logo=docker&logoColor=DDD7F4" alt="Has a Docker image"></a>
-  <a href=".pre-commit-config.yaml"><img src="https://img.shields.io/badge/Black-pre--commit-DDD7F4?style=flat-square&labelColor=211B42" alt="Black is set up in pre-commit"></a>
-  <a href=".flox/env/manifest.toml"><img src="https://img.shields.io/badge/Flox-dev%20env-DDD7F4?style=flat-square&labelColor=211B42" alt="Developed and checked with Flox"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/PolyForm%20Shield%201.0.0-license-DDD7F4?style=flat-square&labelColor=211B42" alt="PolyForm Shield 1.0.0 license"></a>
+  <a href="main.py"><img src="https://img.shields.io/badge/Python-code-FFCDB8?style=flat-square&labelColor=17121F&logo=python&logoColor=FFCDB8" alt="Written in Python"></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Selenium-browser-FFCDB8?style=flat-square&labelColor=17121F&logo=selenium&logoColor=FFCDB8" alt="Drives the browser with Selenium"></a>
+  <a href="Dockerfile"><img src="https://img.shields.io/badge/Docker-image-FFCDB8?style=flat-square&labelColor=17121F&logo=docker&logoColor=FFCDB8" alt="Has a Docker image"></a>
+  <a href=".pre-commit-config.yaml"><img src="https://img.shields.io/badge/Black-pre--commit-FFCDB8?style=flat-square&labelColor=17121F" alt="Black is set up in pre-commit"></a>
+  <a href=".flox/env/manifest.toml"><img src="https://img.shields.io/badge/Flox-dev%20env-FFCDB8?style=flat-square&labelColor=17121F" alt="Developed and checked with Flox"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/PolyForm%20Shield%201.0.0-license-FFCDB8?style=flat-square&labelColor=17121F" alt="PolyForm Shield 1.0.0 license"></a>
 </p>
 
 A Selenium-based ChatGPT interaction automation tool. This script initializes a browser session, interacts with ChatGPT using predefined prompts, and facilitates automated conversations with ChatGPT. Ideal for fetching responses and conducting tests or demonstrations.

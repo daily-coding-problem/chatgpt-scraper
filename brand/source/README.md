@@ -15,4 +15,5 @@ npm ci
 CHROME=/path/to/chrome npm run build
 ```
 
-`avatar.png` is the organization's mark. The Geist fonts come from the `@fontsource-variable` packages (SIL Open Font License 1.1).
+`avatar.png` is the organization's mark. Geist Mono comes from the `@fontsource-variable` package and Libre Franklin from `LibreFranklin.ttf`, both
+under the SIL Open Font License 1.1; see `LibreFranklin-OFL.txt`.
